@@ -1,4 +1,4 @@
-# XeldoRenders (Veyra PC Port)
+# XeldoRenders
 
 Standalone, 100% offline **PC Game Frame Generation & Neural Rendering** port derived from **Veyra-NRVideo**, stripped of console remote play (`PS5` / `Chiaki` / `Xbox`), network streaming (`Sunshine` / `Moonlight`), capture cards, and all API-key/cloud dependencies.
 
